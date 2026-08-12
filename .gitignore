@@ -1,0 +1,11 @@
+# Build output (auto-generated, not needed in GitHub)
+/bin/
+/target/
+/build/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
